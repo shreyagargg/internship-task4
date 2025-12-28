@@ -3194,9 +3194,11 @@ font-size: 18px;
 }
 .footer_copyright p{
 color: #fff;
+width: 100%;
 text-align: center;
 text-transform: capitalize;
 } 
+
 .footer_menu{float: right;}
 @media only screen and (max-width:480px){
 .footer_menu {
@@ -4742,4 +4744,3 @@ border: 1px solid #4d54fd!important;
 	padding: 20px;
 }
 /*END SHOP CSS*/
-
